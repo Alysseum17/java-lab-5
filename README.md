@@ -127,7 +127,14 @@ public record RateFeePolicy(BigDecimal feePercent, boolean isVip) {
 | `feePercent` | `BigDecimal` | Частка комісії; `0.01` відповідає 1% |
 | `isVip` | `boolean` | Ознака VIP-клієнта |
 
-Результат обробки пакета — `List<BigDecimal>`, що містить суми після конвертації та застосування комісії у порядку вхідних запитів. Для Java-клієнта цей список доступний через `CompletableFuture<List<BigDecimal>>`.
+Компактний конструктор RateFeePolicy додано для забезпечення контракту @NullMarked та виконання загальної вимоги щодо валідації Java Records.
+
+### Результат обробки
+
+Результат обробки пакета — `List<BigDecimal>`, що містить
+суми після конвертації та застосування комісії у порядку
+вхідних запитів. Для Java-клієнта цей список доступний
+через `CompletableFuture<List<BigDecimal>>`.
 
 ## Архітектура та алгоритм обробки
 
