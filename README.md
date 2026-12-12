@@ -498,7 +498,7 @@ find build/classes/java/main -name '*.class' -exec javap -v {} + \
 
 Для перевірки конкурентності використовуються `CountDownLatch`, `ConcurrentLinkedQueue` та атомарні змінні. Тести підтверджують перекриття блокуючих викликів, виконання на віртуальних потоках (`Thread.isVirtual()`), ізоляцію помилки одного пакета від іншого активного пакета та коректну обробку виняткового завершення future. Конкурентність перевіряється за синхронізацією подій, а не за припущеннями про швидкість виконання.
 
-Усі 46 тестів завершилися успішно, без помилок та пропусків. Тривалість тестового запуску за звітом — 2.790 с.
+Усі 46 тестів завершилися успішно, без помилок та пропусків. Тривалість тестового запуску за звітом — 3.168 с.
 
 HTML-звіт із результатами тестування знаходиться за шляхом:
 
@@ -564,7 +564,7 @@ build/reports/jacoco/test/html/index.html
 
 - Java 25 LTS (Records, BigDecimal, Virtual Threads, CompletableFuture)
 - Kotlin 2.5.0 (JVM, Null Safety, Extension Functions, JVM-анотації)
-- Kotlin Coroutines 1.10.2 (`kotlinx-coroutines-core`, `kotlinx-coroutines-jdk8`)
+- Kotlin Coroutines 1.11.0 (`kotlinx-coroutines-core`, `kotlinx-coroutines-jdk8`)
 - JSpecify 1.0.0
 - Gradle 9.8.0 (Kotlin DSL, Gradle Wrapper, Application Plugin, Java Toolchain)
 - Gradle Version Catalogs (`gradle/libs.versions.toml`)
