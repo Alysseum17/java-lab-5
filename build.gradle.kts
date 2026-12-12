@@ -3,6 +3,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 plugins {
     id("java")
     id("jacoco")
+    id("application")
     alias(libs.plugins.kotlin.jvm)
 }
 
@@ -36,6 +37,10 @@ kotlin {
         jvmTarget.set(JvmTarget.JVM_25)
         freeCompilerArgs.add("-Xnullability-annotations=@org.jspecify.annotations:strict")
     }
+}
+
+application {
+    mainClass.set("ua.kpi.comsys.java.HybridApp")
 }
 
 jacoco {
